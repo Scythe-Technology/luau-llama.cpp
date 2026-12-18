@@ -23,7 +23,7 @@ b.bind({
     luau = {
         aliases = {
             llama = llama:path("src"),
-            zune = b.std(),
+            -- ... rest of your aliases
         },
     },
 })
