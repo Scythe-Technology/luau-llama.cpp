@@ -36,5 +36,5 @@ return {
             },
         })
     end,
-    paths = { "src", "examples", "README.md" },
+    paths = { "src", "README.md", "LICENSE", "LLAMA-LICENSE" },
 }
