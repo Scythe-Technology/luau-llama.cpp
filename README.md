@@ -3,7 +3,7 @@
 Luau bindings for [llama.cpp](https://github.com/ggml-org/llama.cpp), powered by
 [zune](https://github.com/Scythe-Technology/zune).
 
-https://github.com/user-attachments/assets/320db9d1-e027-47be-90b0-48c57ad860cf
+https://github.com/user-attachments/assets/34bfc5ed-bb0c-432f-bbe3-77f6f8aa43a7
 
 ## Requirements
 
